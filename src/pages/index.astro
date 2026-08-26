@@ -1,313 +1,1049 @@
 ---
-const title = "2 Pasos Adelante";
+const title = "2 Pasos Adelante | Strategic Procurement & Project Supply";
 const description =
   "Strategic procurement, sourcing and project supply solutions for construction, electrical, industrial and infrastructure projects.";
 ---
 
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <meta name="description" content={description} />
-    <title>{title}</title>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <style>
-      :root {
-        --yellow: #ffd100;
-        --black: #111111;
-        --gray: #666666;
-        --light: #f7f7f7;
-        --white: #ffffff;
-      }
+  <title>{title}</title>
+  <meta name="description" content={description} />
 
-      * {
-        box-sizing: border-box;
-        margin: 0;
-        padding: 0;
-      }
+  <style>
+    :root {
+      --yellow: #e9b923;
+      --yellow-dark: #c99a00;
+      --charcoal: #373b40;
+      --dark: #22262b;
+      --black: #15181c;
+      --gray: #69717a;
+      --light-gray: #eef0f2;
+      --white: #ffffff;
+      --max: 1180px;
+    }
 
-      body {
-        font-family: Arial, Helvetica, sans-serif;
-        color: var(--black);
-        background: var(--white);
-        line-height: 1.5;
-      }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-      .container {
-        width: min(1120px, 92%);
-        margin: 0 auto;
-      }
+    html {
+      scroll-behavior: smooth;
+    }
 
-      header {
-        padding: 24px 0;
-        border-bottom: 1px solid #e8e8e8;
-      }
+    body {
+      font-family:
+        Inter, Arial, Helvetica, sans-serif;
+      color: var(--charcoal);
+      background: var(--white);
+      line-height: 1.6;
+    }
 
-      .brand {
-        display: flex;
-        align-items: center;
-        gap: 14px;
-        font-weight: 800;
-        font-size: 1.15rem;
-      }
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
-      .brand-mark {
-        font-size: 2.7rem;
-        line-height: 1;
-        font-weight: 900;
-        color: var(--yellow);
+    .container {
+      width: min(92%, var(--max));
+      margin: auto;
+    }
+
+    /* HEADER */
+
+    header {
+      background: rgba(255,255,255,.97);
+      border-bottom: 1px solid #e7e7e7;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav {
+      min-height: 86px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font-weight: 800;
+      letter-spacing: .03em;
+    }
+
+    .brand-number {
+      color: var(--yellow);
+      font-size: 42px;
+      line-height: 1;
+      font-weight: 900;
+    }
+
+    .brand-name {
+      font-size: 18px;
+      line-height: 1.05;
+      color: var(--charcoal);
+    }
+
+    .brand-arrow {
+      color: var(--yellow);
+      font-size: 28px;
+      letter-spacing: -8px;
+      margin-left: 4px;
+    }
+
+    nav ul {
+      display: flex;
+      align-items: center;
+      list-style: none;
+      gap: 27px;
+      font-size: 14px;
+      font-weight: 650;
+    }
+
+    nav a:hover {
+      color: var(--yellow-dark);
+    }
+
+    .nav-cta {
+      background: var(--yellow);
+      color: var(--black);
+      padding: 11px 18px;
+      border-radius: 4px;
+      font-weight: 800;
+    }
+
+    /* HERO */
+
+    .hero {
+      min-height: 690px;
+      display: flex;
+      align-items: center;
+      background:
+        linear-gradient(105deg, rgba(255,255,255,.98) 0%, rgba(255,255,255,.94) 57%, rgba(255,255,255,.78) 100%),
+        linear-gradient(135deg, #f3f3f3 0%, #ffffff 100%);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 520px;
+      height: 520px;
+      right: -180px;
+      bottom: -190px;
+      border: 70px solid rgba(233,185,35,.13);
+      transform: rotate(45deg);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr .75fr;
+      gap: 80px;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .eyebrow {
+      color: var(--charcoal);
+      text-transform: uppercase;
+      letter-spacing: .19em;
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 22px;
+    }
+
+    h1 {
+      font-size: clamp(48px, 6vw, 84px);
+      line-height: .98;
+      letter-spacing: -.045em;
+      max-width: 790px;
+      color: var(--charcoal);
+    }
+
+    h1 span {
+      color: var(--yellow);
+    }
+
+    .hero-copy {
+      max-width: 670px;
+      font-size: 18px;
+      color: var(--gray);
+      margin-top: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      margin-top: 34px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      padding: 15px 25px;
+      border-radius: 4px;
+      font-weight: 800;
+      transition: .2s ease;
+    }
+
+    .btn-primary {
+      background: var(--yellow);
+      color: var(--black);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      background: #f1c638;
+    }
+
+    .btn-secondary {
+      border: 1px solid var(--charcoal);
+      color: var(--charcoal);
+    }
+
+    .hero-panel {
+      background: var(--dark);
+      padding: 42px;
+      color: var(--white);
+      border-left: 7px solid var(--yellow);
+      box-shadow: 0 26px 70px rgba(0,0,0,.13);
+    }
+
+    .hero-panel h3 {
+      font-size: 25px;
+      line-height: 1.2;
+      margin-bottom: 18px;
+    }
+
+    .hero-panel p {
+      color: #d3d7db;
+    }
+
+    .hero-panel .rule {
+      width: 52px;
+      height: 3px;
+      background: var(--yellow);
+      margin: 25px 0;
+    }
+
+    /* SECTIONS */
+
+    section {
+      padding: 100px 0;
+    }
+
+    .section-label {
+      font-size: 12px;
+      font-weight: 850;
+      text-transform: uppercase;
+      letter-spacing: .18em;
+      color: var(--yellow-dark);
+      margin-bottom: 12px;
+    }
+
+    h2 {
+      font-size: clamp(35px, 4vw, 54px);
+      line-height: 1.08;
+      letter-spacing: -.035em;
+      color: var(--charcoal);
+      max-width: 760px;
+    }
+
+    .lead {
+      max-width: 770px;
+      margin-top: 22px;
+      font-size: 18px;
+      color: var(--gray);
+    }
+
+    /* WHAT WE DO */
+
+    .services {
+      background: #f7f7f6;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 48px;
+    }
+
+    .card {
+      background: var(--white);
+      padding: 34px 28px;
+      border-top: 4px solid var(--yellow);
+      min-height: 250px;
+      box-shadow: 0 12px 35px rgba(0,0,0,.045);
+      transition: .2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card-number {
+      font-size: 13px;
+      color: var(--yellow-dark);
+      font-weight: 900;
+      margin-bottom: 26px;
+    }
+
+    .card h3 {
+      font-size: 23px;
+      margin-bottom: 13px;
+      color: var(--charcoal);
+    }
+
+    .card p {
+      color: var(--gray);
+      font-size: 15px;
+    }
+
+    /* PROCESS */
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: .75fr 1.25fr;
+      gap: 80px;
+      align-items: start;
+    }
+
+    .steps {
+      display: grid;
+      gap: 0;
+      border-top: 1px solid #ddd;
+    }
+
+    .step {
+      display: grid;
+      grid-template-columns: 80px 1fr;
+      gap: 22px;
+      padding: 26px 0;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .step strong {
+      font-size: 31px;
+      color: var(--yellow);
+    }
+
+    .step h3 {
+      font-size: 20px;
+      margin-bottom: 5px;
+    }
+
+    .step p {
+      color: var(--gray);
+    }
+
+    /* WHY US */
+
+    .why {
+      background: var(--dark);
+      color: white;
+    }
+
+    .why h2 {
+      color: white;
+    }
+
+    .why .lead {
+      color: #c6cbd0;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2px;
+      background: #3c4146;
+      margin-top: 52px;
+    }
+
+    .why-item {
+      background: var(--dark);
+      padding: 38px;
+    }
+
+    .why-item span {
+      color: var(--yellow);
+      font-size: 22px;
+      font-weight: 900;
+    }
+
+    .why-item h3 {
+      margin: 13px 0 8px;
+      font-size: 22px;
+    }
+
+    .why-item p {
+      color: #bfc5ca;
+    }
+
+    /* EXPERIENCE */
+
+    .experience-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .experience-box {
+      background: #f4f4f3;
+      padding: 50px;
+      border-left: 7px solid var(--yellow);
+    }
+
+    .experience-box h3 {
+      font-size: 29px;
+      margin-bottom: 19px;
+    }
+
+    .experience-box ul {
+      list-style: none;
+      display: grid;
+      gap: 13px;
+      color: var(--gray);
+    }
+
+    .experience-box li::before {
+      content: "›";
+      color: var(--yellow-dark);
+      font-weight: 900;
+      padding-right: 11px;
+    }
+
+    /* MISSION VISION */
+
+    .mission {
+      background: #f7f7f6;
+    }
+
+    .mission-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
+      margin-top: 45px;
+    }
+
+    .mission-box {
+      background: white;
+      padding: 45px;
+      border-bottom: 5px solid var(--yellow);
+    }
+
+    .mission-box h3 {
+      font-size: 27px;
+      margin-bottom: 15px;
+    }
+
+    .mission-box p {
+      color: var(--gray);
+    }
+
+    /* CTA */
+
+    .cta {
+      background: var(--yellow);
+      padding: 85px 0;
+    }
+
+    .cta-grid {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .cta h2 {
+      color: var(--black);
+      max-width: 780px;
+    }
+
+    .cta p {
+      margin-top: 16px;
+      color: #4b431e;
+      max-width: 700px;
+    }
+
+    .cta .btn {
+      background: var(--dark);
+      color: white;
+      min-width: 205px;
+    }
+
+    /* CONTACT */
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: .8fr 1.2fr;
+      gap: 80px;
+    }
+
+    .contact-info p {
+      color: var(--gray);
+      margin-top: 20px;
+    }
+
+    .contact-links {
+      margin-top: 30px;
+      display: grid;
+      gap: 10px;
+      font-weight: 750;
+    }
+
+    .contact-links a:hover {
+      color: var(--yellow-dark);
+    }
+
+    .contact-box {
+      background: var(--dark);
+      color: white;
+      padding: 45px;
+    }
+
+    .contact-box h3 {
+      font-size: 27px;
+      margin-bottom: 16px;
+    }
+
+    .contact-box p {
+      color: #c4c9ce;
+      margin-bottom: 30px;
+    }
+
+    .contact-box .btn-primary {
+      margin-right: 10px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: var(--black);
+      color: #aeb4ba;
+      padding: 40px 0;
+      font-size: 13px;
+    }
+
+    .footer-grid {
+      display: flex;
+      justify-content: space-between;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .footer-brand {
+      color: white;
+      font-weight: 800;
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 900px) {
+      nav ul {
+        display: none;
       }
 
       .hero {
-        padding: 100px 0 90px;
+        padding: 90px 0;
+        min-height: auto;
       }
 
-      .hero-grid {
-        display: grid;
-        grid-template-columns: 1.2fr 0.8fr;
-        gap: 60px;
-        align-items: center;
+      .hero-grid,
+      .process-grid,
+      .experience-grid,
+      .contact-grid,
+      .cta-grid {
+        grid-template-columns: 1fr;
       }
 
-      .eyebrow {
-        color: var(--gray);
-        font-size: 0.9rem;
-        font-weight: 700;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-        margin-bottom: 18px;
+      .hero-panel {
+        margin-top: 20px;
+      }
+
+      .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .why-grid,
+      .mission-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 560px) {
+      section {
+        padding: 75px 0;
+      }
+
+      .card-grid {
+        grid-template-columns: 1fr;
       }
 
       h1 {
-        font-size: clamp(3rem, 7vw, 6rem);
-        line-height: 0.95;
-        letter-spacing: -0.04em;
-        margin-bottom: 28px;
+        font-size: 52px;
       }
 
-      h1 span {
-        color: var(--yellow);
+      .brand-number {
+        font-size: 35px;
       }
 
-      .hero p {
-        font-size: 1.2rem;
-        color: var(--gray);
-        max-width: 720px;
-        margin-bottom: 34px;
+      .brand-name {
+        font-size: 15px;
       }
 
-      .btn {
-        display: inline-block;
-        background: var(--yellow);
-        color: var(--black);
-        text-decoration: none;
-        font-weight: 800;
-        padding: 15px 24px;
-        border-radius: 4px;
-      }
-
-      .hero-card {
-        background: var(--black);
-        color: var(--white);
-        padding: 38px;
-        border-left: 8px solid var(--yellow);
-      }
-
-      .hero-card h3 {
-        font-size: 1.4rem;
-        margin-bottom: 20px;
-      }
-
-      .hero-card p {
-        color: #d5d5d5;
-        font-size: 1rem;
-        margin-bottom: 0;
-      }
-
-      section {
-        padding: 80px 0;
-      }
-
-      .section-light {
-        background: var(--light);
-      }
-
-      .section-title {
-        font-size: 2.2rem;
-        margin-bottom: 40px;
-      }
-
-      .services {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 24px;
-      }
-
-      .service {
-        background: var(--white);
+      .hero-panel,
+      .contact-box,
+      .experience-box,
+      .mission-box {
         padding: 30px;
-        border-top: 5px solid var(--yellow);
       }
+    }
+  </style>
+</head>
 
-      .service h3 {
-        margin-bottom: 14px;
-      }
+<body>
 
-      .service p {
-        color: var(--gray);
-      }
+<header>
+  <div class="container nav">
+    <a href="#" class="brand">
+      <span class="brand-number">2</span>
+      <span class="brand-name">PASOS<br />ADELANTE</span>
+      <span class="brand-arrow">››</span>
+    </a>
 
-      .industries {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 12px;
-      }
+    <nav>
+      <ul>
+        <li><a href="#services">Solutions</a></li>
+        <li><a href="#sectors">Industries</a></li>
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact" class="nav-cta">Request a Quote</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
 
-      .pill {
-        border: 1px solid #d8d8d8;
-        padding: 10px 16px;
-        font-weight: 700;
-      }
 
-      .cta {
-        background: var(--black);
-        color: var(--white);
-      }
+<main>
 
-      .cta p {
-        color: #cccccc;
-        max-width: 720px;
-        margin-bottom: 28px;
-      }
+  <section class="hero">
+    <div class="container hero-grid">
 
-      footer {
-        padding: 30px 0;
-        font-size: 0.9rem;
-        color: var(--gray);
-      }
-
-      @media (max-width: 800px) {
-        .hero-grid,
-        .services {
-          grid-template-columns: 1fr;
-        }
-
-        .hero {
-          padding: 70px 0;
-        }
-
-        .hero-card {
-          margin-top: 20px;
-        }
-      }
-    </style>
-  </head>
-
-  <body>
-    <header>
-      <div class="container">
-        <div class="brand">
-          <div class="brand-mark">2</div>
-          <div>2 PASOS ADELANTE &gt;&gt;</div>
+      <div>
+        <div class="eyebrow">
+          Strategic Procurement • Sourcing • Project Supply
         </div>
-      </div>
-    </header>
 
-    <main>
-      <section class="hero">
-        <div class="container hero-grid">
-          <div>
-            <div class="eyebrow">Strategic Procurement • Sourcing • Project Supply</div>
+        <h1>
+          Stay <span>two steps</span><br />
+          ahead.
+        </h1>
 
-            <h1>
-              Stay <span>Two Steps Ahead.</span>
-            </h1>
+        <p class="hero-copy">
+          We help contractors, project teams and businesses identify,
+          source and coordinate critical materials and project requirements
+          with speed, clarity and disciplined execution.
+        </p>
 
-            <p>
-              We help contractors and project teams source critical materials,
-              reduce procurement friction and secure supply before shortages,
-              delays or lead-time problems impact execution.
-            </p>
+        <div class="hero-actions">
+          <a href="mailto:quotes@2pasosadelante.com" class="btn btn-primary">
+            Request a Quote
+          </a>
 
-            <a class="btn" href="#contact">REQUEST A QUOTE</a>
-          </div>
-
-          <div class="hero-card">
-            <h3>Strategy • Action • Results</h3>
-            <p>
-              We identify supply opportunities early, locate qualified sources
-              and coordinate procurement with speed, clarity and commercial discipline.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section-light">
-        <div class="container">
-          <h2 class="section-title">What We Do</h2>
-
-          <div class="services">
-            <div class="service">
-              <h3>Strategic Procurement</h3>
-              <p>
-                Material sourcing and supplier identification focused on cost,
-                availability and project schedule.
-              </p>
-            </div>
-
-            <div class="service">
-              <h3>Critical & Hard-to-Find Materials</h3>
-              <p>
-                We focus on sensitive items, constrained supply and materials
-                where lead time creates commercial opportunity.
-              </p>
-            </div>
-
-            <div class="service">
-              <h3>Project Supply Support</h3>
-              <p>
-                Coordination from sourcing and quotation through logistics
-                and delivery to warehouse or jobsite.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section>
-        <div class="container">
-          <h2 class="section-title">Industries</h2>
-
-          <div class="industries">
-            <div class="pill">Electrical</div>
-            <div class="pill">Construction</div>
-            <div class="pill">Industrial</div>
-            <div class="pill">Infrastructure</div>
-          </div>
-        </div>
-      </section>
-
-      <section class="cta" id="contact">
-        <div class="container">
-          <h2 class="section-title">Need a Material Quote?</h2>
-
-          <p>
-            Send us your material list, BOM, specifications or project requirements.
-            We will review availability, sourcing options and delivery strategy.
-          </p>
-
-          <a class="btn" href="mailto:contact@2pasosadelante.com">
-            CONTACT US
+          <a href="#services" class="btn btn-secondary">
+            Explore Our Solutions
           </a>
         </div>
-      </section>
-    </main>
-
-    <footer>
-      <div class="container">
-        © 2026 2 Pasos Adelante • Chicago, Illinois
       </div>
-    </footer>
-  </body>
+
+
+      <div class="hero-panel">
+        <h3>Strategy • Action • Results</h3>
+
+        <div class="rule"></div>
+
+        <p>
+          We identify supply opportunities early, locate qualified sources,
+          coordinate alternatives and support procurement decisions designed
+          to keep projects moving.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <section id="services" class="services">
+    <div class="container">
+
+      <div class="section-label">What We Do</div>
+
+      <h2>
+        Procurement built around the project — not around a catalog.
+      </h2>
+
+      <p class="lead">
+        Tell us what the project requires. We work backward from the
+        specification, timeline and delivery objective to help identify
+        practical sourcing and supply options.
+      </p>
+
+      <div class="card-grid">
+
+        <div class="card">
+          <div class="card-number">01</div>
+          <h3>Electrical</h3>
+          <p>
+            Support sourcing for electrical materials, components,
+            project requirements and specialized supply needs.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-number">02</div>
+          <h3>Construction</h3>
+          <p>
+            Material sourcing and procurement support for contractors,
+            builders and construction project teams.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-number">03</div>
+          <h3>Industrial</h3>
+          <p>
+            Supplier identification and sourcing support for equipment,
+            materials and operational project requirements.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-number">04</div>
+          <h3>Infrastructure</h3>
+          <p>
+            Procurement coordination for infrastructure-related materials,
+            systems and project supply requirements.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section id="sectors">
+    <div class="container process-grid">
+
+      <div>
+        <div class="section-label">How We Work</div>
+
+        <h2>
+          Less friction between requirement and result.
+        </h2>
+
+        <p class="lead">
+          Our role is to simplify the sourcing process and help turn
+          project requirements into actionable procurement.
+        </p>
+      </div>
+
+      <div class="steps">
+
+        <div class="step">
+          <strong>01</strong>
+          <div>
+            <h3>Understand the requirement</h3>
+            <p>
+              Specifications, quantities, timing, delivery conditions
+              and project priorities.
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <strong>02</strong>
+          <div>
+            <h3>Identify supply options</h3>
+            <p>
+              Search, qualify and compare potential sources based on
+              the needs of the project.
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <strong>03</strong>
+          <div>
+            <h3>Coordinate procurement</h3>
+            <p>
+              Align sourcing, commercial conditions and logistics
+              around the required outcome.
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <strong>04</strong>
+          <div>
+            <h3>Keep the project moving</h3>
+            <p>
+              Reduce unnecessary delays, fragmented sourcing and
+              avoidable procurement friction.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section id="why" class="why">
+    <div class="container">
+
+      <div class="section-label">Why 2 Pasos Adelante</div>
+
+      <h2>
+        Because procurement is not just buying.
+        It is timing, information and execution.
+      </h2>
+
+      <p class="lead">
+        Our value is created before the purchase order is issued:
+        understanding the requirement, anticipating obstacles and
+        building options before they become urgent.
+      </p>
+
+      <div class="why-grid">
+
+        <div class="why-item">
+          <span>01</span>
+          <h3>Anticipation</h3>
+          <p>
+            We look ahead to identify needs, risks and sourcing alternatives
+            before they become project delays.
+          </p>
+        </div>
+
+        <div class="why-item">
+          <span>02</span>
+          <h3>Commercial Discipline</h3>
+          <p>
+            We approach sourcing with clear requirements, supplier comparison
+            and an emphasis on practical project outcomes.
+          </p>
+        </div>
+
+        <div class="why-item">
+          <span>03</span>
+          <h3>Technical Understanding</h3>
+          <p>
+            Experience with project budgeting, technical drawings,
+            specifications and solution-oriented sales supports better
+            communication between buyer and supplier.
+          </p>
+        </div>
+
+        <div class="why-item">
+          <span>04</span>
+          <h3>One Point of Coordination</h3>
+          <p>
+            Instead of chasing multiple sources independently,
+            clients can centralize the requirement and let us work
+            on the sourcing path.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section id="experience">
+    <div class="container experience-grid">
+
+      <div>
+        <div class="section-label">Experience</div>
+
+        <h2>
+          Commercial experience with a practical understanding of projects.
+        </h2>
+
+        <p class="lead">
+          Our background combines commercial development, project budgeting,
+          supplier relationships, technical interpretation and operational
+          experience — a combination designed for real-world procurement.
+        </p>
+      </div>
+
+      <div class="experience-box">
+        <h3>Relevant capabilities</h3>
+
+        <ul>
+          <li>Project design and budgeting</li>
+          <li>Supplier relationship management</li>
+          <li>Technical sales and client solutions</li>
+          <li>Blueprint reading and measurement</li>
+          <li>Commercial negotiation and sourcing</li>
+          <li>Project and operational coordination</li>
+          <li>Construction-related supply experience</li>
+          <li>Customer-focused problem solving</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+
+  <section class="mission">
+    <div class="container">
+
+      <div class="section-label">Direction</div>
+
+      <h2>
+        Built to create practical value between demand and supply.
+      </h2>
+
+      <div class="mission-grid">
+
+        <div class="mission-box">
+          <h3>Mission</h3>
+
+          <p>
+            To help contractors, companies and project teams secure the
+            materials and solutions they need through disciplined sourcing,
+            responsive coordination and commercially sound execution.
+          </p>
+        </div>
+
+        <div class="mission-box">
+          <h3>Vision</h3>
+
+          <p>
+            To become a trusted procurement and project supply partner
+            recognized for anticipation, reliability and the ability to
+            turn complex requirements into practical sourcing solutions.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section class="cta">
+    <div class="container cta-grid">
+
+      <div>
+        <h2>
+          Have a material requirement or project supply challenge?
+        </h2>
+
+        <p>
+          Send us the specifications, quantities or project requirements.
+          We will review the opportunity and determine how we can help.
+        </p>
+      </div>
+
+      <a
+        href="mailto:quotes@2pasosadelante.com"
+        class="btn"
+      >
+        Send Your Requirement →
+      </a>
+
+    </div>
+  </section>
+
+
+  <section id="contact">
+    <div class="container contact-grid">
+
+      <div class="contact-info">
+        <div class="section-label">Contact</div>
+
+        <h2>Start with the requirement.</h2>
+
+        <p>
+          If you already know what you need, send us the specifications.
+          If the sourcing path is unclear, tell us the problem and
+          we will evaluate the options.
+        </p>
+
+        <div class="contact-links">
+          <a href="mailto:contact@2pasosadelante.com">
+            contact@2pasosadelante.com
+          </a>
+
+          <a href="mailto:quotes@2pasosadelante.com">
+            quotes@2pasosadelante.com
+          </a>
+        </div>
+      </div>
+
+
+      <div class="contact-box">
+        <h3>Request a Quote</h3>
+
+        <p>
+          Include the material description, specification, quantity,
+          delivery location and required timing whenever available.
+        </p>
+
+        <a
+          href="mailto:quotes@2pasosadelante.com"
+          class="btn btn-primary"
+        >
+          Email Requirements
+        </a>
+
+        <a
+          href="https://wa.me/13129729152"
+          target="_blank"
+          rel="noopener"
+          class="btn btn-secondary"
+          style="color:white;border-color:white;"
+        >
+          WhatsApp
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+
+<footer>
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      2 PASOS ADELANTE ››
+    </div>
+
+    <div>
+      Strategic Procurement • Sourcing • Project Supply
+    </div>
+
+    <div>
+      © {new Date().getFullYear()} 2 Pasos Adelante
+    </div>
+  </div>
+</footer>
+
+</body>
 </html>
