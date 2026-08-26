@@ -1,50 +1,313 @@
 ---
-import BaseHead from '../components/BaseHead.astro';
-import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro';
-import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
+const title = "2 Pasos Adelante";
+const description =
+  "Strategic procurement, sourcing and project supply solutions for construction, electrical, industrial and infrastructure projects.";
 ---
 
 <!doctype html>
 <html lang="en">
-	<head>
-		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
-	</head>
-	<body>
-		<Header />
-		<main>
-			<h1>🧑‍🚀 Hello, Astronaut!</h1>
-			<p>
-				Welcome to the official <a href="https://astro.build/">Astro</a> blog starter template. This
-				template serves as a lightweight, minimally-styled starting point for anyone looking to build
-				a personal website, blog, or portfolio with Astro.
-			</p>
-			<p>
-				This template comes with a few integrations already configured in your
-				<code>astro.config.mjs</code> file. You can customize your setup with
-				<a href="https://astro.build/integrations">Astro Integrations</a> to add tools like Tailwind,
-				React, or Vue to your project.
-			</p>
-			<p>Here are a few ideas on how to get started with the template:</p>
-			<ul>
-				<li>Edit this page in <code>src/pages/index.astro</code></li>
-				<li>Edit the site header items in <code>src/components/Header.astro</code></li>
-				<li>Add your name to the footer in <code>src/components/Footer.astro</code></li>
-				<li>Check out the included blog posts in <code>src/content/blog/</code></li>
-				<li>Customize the blog post page layout in <code>src/layouts/BlogPost.astro</code></li>
-			</ul>
-			<p>
-				Have fun! If you get stuck, remember to <a href="https://docs.astro.build/"
-					>read the docs
-				</a> or <a href="https://astro.build/chat">join us on Discord</a> to ask questions.
-			</p>
-			<p>
-				Looking for a blog template with a bit more personality? Check out <a
-					href="https://github.com/Charca/astro-blog-template"
-					>astro-blog-template
-				</a> by <a href="https://twitter.com/Charca">Maxi Ferreira</a>.
-			</p>
-		</main>
-		<Footer />
-	</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+
+    <style>
+      :root {
+        --yellow: #ffd100;
+        --black: #111111;
+        --gray: #666666;
+        --light: #f7f7f7;
+        --white: #ffffff;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        color: var(--black);
+        background: var(--white);
+        line-height: 1.5;
+      }
+
+      .container {
+        width: min(1120px, 92%);
+        margin: 0 auto;
+      }
+
+      header {
+        padding: 24px 0;
+        border-bottom: 1px solid #e8e8e8;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        font-weight: 800;
+        font-size: 1.15rem;
+      }
+
+      .brand-mark {
+        font-size: 2.7rem;
+        line-height: 1;
+        font-weight: 900;
+        color: var(--yellow);
+      }
+
+      .hero {
+        padding: 100px 0 90px;
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 60px;
+        align-items: center;
+      }
+
+      .eyebrow {
+        color: var(--gray);
+        font-size: 0.9rem;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        margin-bottom: 18px;
+      }
+
+      h1 {
+        font-size: clamp(3rem, 7vw, 6rem);
+        line-height: 0.95;
+        letter-spacing: -0.04em;
+        margin-bottom: 28px;
+      }
+
+      h1 span {
+        color: var(--yellow);
+      }
+
+      .hero p {
+        font-size: 1.2rem;
+        color: var(--gray);
+        max-width: 720px;
+        margin-bottom: 34px;
+      }
+
+      .btn {
+        display: inline-block;
+        background: var(--yellow);
+        color: var(--black);
+        text-decoration: none;
+        font-weight: 800;
+        padding: 15px 24px;
+        border-radius: 4px;
+      }
+
+      .hero-card {
+        background: var(--black);
+        color: var(--white);
+        padding: 38px;
+        border-left: 8px solid var(--yellow);
+      }
+
+      .hero-card h3 {
+        font-size: 1.4rem;
+        margin-bottom: 20px;
+      }
+
+      .hero-card p {
+        color: #d5d5d5;
+        font-size: 1rem;
+        margin-bottom: 0;
+      }
+
+      section {
+        padding: 80px 0;
+      }
+
+      .section-light {
+        background: var(--light);
+      }
+
+      .section-title {
+        font-size: 2.2rem;
+        margin-bottom: 40px;
+      }
+
+      .services {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+
+      .service {
+        background: var(--white);
+        padding: 30px;
+        border-top: 5px solid var(--yellow);
+      }
+
+      .service h3 {
+        margin-bottom: 14px;
+      }
+
+      .service p {
+        color: var(--gray);
+      }
+
+      .industries {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .pill {
+        border: 1px solid #d8d8d8;
+        padding: 10px 16px;
+        font-weight: 700;
+      }
+
+      .cta {
+        background: var(--black);
+        color: var(--white);
+      }
+
+      .cta p {
+        color: #cccccc;
+        max-width: 720px;
+        margin-bottom: 28px;
+      }
+
+      footer {
+        padding: 30px 0;
+        font-size: 0.9rem;
+        color: var(--gray);
+      }
+
+      @media (max-width: 800px) {
+        .hero-grid,
+        .services {
+          grid-template-columns: 1fr;
+        }
+
+        .hero {
+          padding: 70px 0;
+        }
+
+        .hero-card {
+          margin-top: 20px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <div class="container">
+        <div class="brand">
+          <div class="brand-mark">2</div>
+          <div>2 PASOS ADELANTE &gt;&gt;</div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <div class="eyebrow">Strategic Procurement • Sourcing • Project Supply</div>
+
+            <h1>
+              Stay <span>Two Steps Ahead.</span>
+            </h1>
+
+            <p>
+              We help contractors and project teams source critical materials,
+              reduce procurement friction and secure supply before shortages,
+              delays or lead-time problems impact execution.
+            </p>
+
+            <a class="btn" href="#contact">REQUEST A QUOTE</a>
+          </div>
+
+          <div class="hero-card">
+            <h3>Strategy • Action • Results</h3>
+            <p>
+              We identify supply opportunities early, locate qualified sources
+              and coordinate procurement with speed, clarity and commercial discipline.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-light">
+        <div class="container">
+          <h2 class="section-title">What We Do</h2>
+
+          <div class="services">
+            <div class="service">
+              <h3>Strategic Procurement</h3>
+              <p>
+                Material sourcing and supplier identification focused on cost,
+                availability and project schedule.
+              </p>
+            </div>
+
+            <div class="service">
+              <h3>Critical & Hard-to-Find Materials</h3>
+              <p>
+                We focus on sensitive items, constrained supply and materials
+                where lead time creates commercial opportunity.
+              </p>
+            </div>
+
+            <div class="service">
+              <h3>Project Supply Support</h3>
+              <p>
+                Coordination from sourcing and quotation through logistics
+                and delivery to warehouse or jobsite.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container">
+          <h2 class="section-title">Industries</h2>
+
+          <div class="industries">
+            <div class="pill">Electrical</div>
+            <div class="pill">Construction</div>
+            <div class="pill">Industrial</div>
+            <div class="pill">Infrastructure</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta" id="contact">
+        <div class="container">
+          <h2 class="section-title">Need a Material Quote?</h2>
+
+          <p>
+            Send us your material list, BOM, specifications or project requirements.
+            We will review availability, sourcing options and delivery strategy.
+          </p>
+
+          <a class="btn" href="mailto:contact@2pasosadelante.com">
+            CONTACT US
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        © 2026 2 Pasos Adelante • Chicago, Illinois
+      </div>
+    </footer>
+  </body>
 </html>
