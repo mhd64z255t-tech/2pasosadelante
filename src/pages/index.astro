@@ -1,9 +1,9 @@
 ---
 const title =
-  "2 Pasos Adelante | Strategic Procurement, Sourcing & Project Supply";
+  "2 Pasos Adelante | Strategic Procurement & Project Supply";
 
 const description =
-  "Strategic procurement, sourcing, supplier identification and project supply solutions for construction, electrical, industrial and infrastructure projects.";
+  "Decision-ready procurement, strategic sourcing and project supply solutions for construction, electrical, industrial and infrastructure projects.";
 
 const contactEmail = "contact@2pasosadelante.com";
 const quotesEmail = "quotes@2pasosadelante.com";
@@ -42,23 +42,17 @@ const whatsappLink =
       --yellow: #f2c300;
       --yellow-soft: #ffd928;
       --yellow-dark: #c89e00;
-
       --black: #101215;
       --dark: #181b20;
       --dark-2: #22262c;
       --graphite: #3d4147;
-
       --gray: #6c737c;
       --gray-2: #90969d;
-
       --light: #f5f5f3;
       --line: #dedede;
       --white: #ffffff;
-
       --max: 1180px;
-
-      --shadow:
-        0 24px 70px rgba(0, 0, 0, .10);
+      --shadow: 0 24px 70px rgba(0, 0, 0, .10);
     }
 
     * {
@@ -72,12 +66,7 @@ const whatsappLink =
     }
 
     body {
-      font-family:
-        Inter,
-        Arial,
-        Helvetica,
-        sans-serif;
-
+      font-family: Inter, Arial, Helvetica, sans-serif;
       background: var(--white);
       color: var(--graphite);
       line-height: 1.6;
@@ -92,12 +81,6 @@ const whatsappLink =
     a {
       color: inherit;
       text-decoration: none;
-    }
-
-    button,
-    input,
-    textarea {
-      font: inherit;
     }
 
     .container {
@@ -126,14 +109,14 @@ const whatsappLink =
     }
 
     h2 {
-      max-width: 820px;
+      max-width: 850px;
       font-size: clamp(36px, 4vw, 56px);
       line-height: 1.06;
       letter-spacing: -.035em;
     }
 
     .lead {
-      max-width: 780px;
+      max-width: 800px;
       margin-top: 22px;
       color: var(--gray);
       font-size: 18px;
@@ -183,7 +166,7 @@ const whatsappLink =
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(255, 255, 255, .97);
+      background: rgba(255,255,255,.97);
       border-bottom: 1px solid #e7e7e7;
       backdrop-filter: blur(9px);
     }
@@ -211,7 +194,7 @@ const whatsappLink =
       display: flex;
       align-items: center;
       list-style: none;
-      gap: 28px;
+      gap: 27px;
     }
 
     nav a {
@@ -294,7 +277,7 @@ const whatsappLink =
     }
 
     h1 {
-      max-width: 790px;
+      max-width: 820px;
       font-size: clamp(49px, 6.4vw, 87px);
       line-height: .97;
       letter-spacing: -.05em;
@@ -305,7 +288,7 @@ const whatsappLink =
     }
 
     .hero-copy {
-      max-width: 700px;
+      max-width: 710px;
       margin-top: 29px;
       font-size: 19px;
       color: var(--gray);
@@ -386,8 +369,7 @@ const whatsappLink =
 
     .value-item {
       padding: 20px 28px;
-      border-right:
-        1px solid rgba(0,0,0,.15);
+      border-right: 1px solid rgba(0,0,0,.15);
     }
 
     .value-item:last-child {
@@ -439,8 +421,7 @@ const whatsappLink =
 
     .sector-grid {
       display: grid;
-      grid-template-columns:
-        repeat(2, minmax(0, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 24px;
       margin-top: 48px;
     }
@@ -451,8 +432,7 @@ const whatsappLink =
       min-height: 330px;
       border-radius: 6px;
       background: var(--dark);
-      box-shadow:
-        0 18px 45px rgba(0,0,0,.09);
+      box-shadow: 0 18px 45px rgba(0,0,0,.09);
     }
 
     .sector-card img {
@@ -474,28 +454,72 @@ const whatsappLink =
       background:
         linear-gradient(
           90deg,
-          rgba(10,12,15,.18),
+          rgba(10,12,15,.15),
           rgba(10,12,15,.01)
         );
+    }
+
+    /* DECISION READY */
+
+    .decision {
+      background: var(--dark);
+      color: white;
+    }
+
+    .decision h2 {
+      color: white;
+    }
+
+    .decision .lead {
+      color: #c1c6cb;
+    }
+
+    .decision-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+      margin-top: 52px;
+      background: #343940;
+    }
+
+    .decision-card {
+      padding: 36px;
+      background: var(--dark);
+    }
+
+    .decision-card span {
+      display: inline-block;
+      color: var(--yellow);
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: .12em;
+    }
+
+    .decision-card h3 {
+      margin: 12px 0 9px;
+      color: white;
+      font-size: 22px;
+    }
+
+    .decision-card p {
+      color: #bec4ca;
     }
 
     /* SOLUTIONS */
 
     .solution-grid {
       display: grid;
-      grid-template-columns:
-        repeat(4, 1fr);
+      grid-template-columns: repeat(4, 1fr);
       gap: 18px;
       margin-top: 48px;
     }
 
     .solution-card {
-      min-height: 270px;
+      min-height: 280px;
       padding: 32px 27px;
       background: white;
       border-top: 4px solid var(--yellow);
-      box-shadow:
-        0 13px 34px rgba(0,0,0,.055);
+      box-shadow: 0 13px 34px rgba(0,0,0,.055);
     }
 
     .solution-num {
@@ -515,7 +539,86 @@ const whatsappLink =
       font-size: 15px;
     }
 
-    /* WHY US */
+    /* COMPARISON */
+
+    .comparison {
+      background: var(--light);
+    }
+
+    .comparison-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      margin-top: 45px;
+    }
+
+    .comparison-box {
+      padding: 38px;
+      background: white;
+      box-shadow: 0 12px 35px rgba(0,0,0,.045);
+    }
+
+    .comparison-box h3 {
+      margin-bottom: 18px;
+      font-size: 24px;
+    }
+
+    .comparison-box ul {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+
+    .comparison-box li {
+      padding-left: 22px;
+      position: relative;
+      color: var(--gray);
+    }
+
+    .comparison-box li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--yellow-dark);
+      font-weight: 900;
+    }
+
+    /* PROCESS */
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: .72fr 1.28fr;
+      gap: 80px;
+      align-items: start;
+    }
+
+    .process-steps {
+      border-top: 1px solid var(--line);
+    }
+
+    .process-step {
+      display: grid;
+      grid-template-columns: 75px 1fr;
+      gap: 20px;
+      padding: 26px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .process-step strong {
+      color: var(--yellow-dark);
+      font-size: 29px;
+    }
+
+    .process-step h3 {
+      margin-bottom: 5px;
+      font-size: 20px;
+    }
+
+    .process-step p {
+      color: var(--gray);
+    }
+
+    /* WHY */
 
     .difference {
       background: var(--dark);
@@ -532,8 +635,7 @@ const whatsappLink =
 
     .difference-grid {
       display: grid;
-      grid-template-columns:
-        repeat(2, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 2px;
       margin-top: 52px;
       background: #343940;
@@ -560,43 +662,6 @@ const whatsappLink =
       color: #bec4ca;
     }
 
-    /* PROCESS */
-
-    .process-grid {
-      display: grid;
-      grid-template-columns:
-        .72fr 1.28fr;
-      gap: 80px;
-      align-items: start;
-    }
-
-    .process-steps {
-      border-top: 1px solid var(--line);
-    }
-
-    .process-step {
-      display: grid;
-      grid-template-columns:
-        75px 1fr;
-      gap: 20px;
-      padding: 26px 0;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .process-step strong {
-      color: var(--yellow-dark);
-      font-size: 29px;
-    }
-
-    .process-step h3 {
-      margin-bottom: 5px;
-      font-size: 20px;
-    }
-
-    .process-step p {
-      color: var(--gray);
-    }
-
     /* EXPERIENCE */
 
     .experience {
@@ -605,8 +670,7 @@ const whatsappLink =
 
     .experience-grid {
       display: grid;
-      grid-template-columns:
-        1fr 1fr;
+      grid-template-columns: 1fr 1fr;
       gap: 75px;
       align-items: center;
     }
@@ -615,8 +679,7 @@ const whatsappLink =
       padding: 48px;
       background: white;
       border-left: 7px solid var(--yellow);
-      box-shadow:
-        0 15px 40px rgba(0,0,0,.055);
+      box-shadow: 0 15px 40px rgba(0,0,0,.055);
     }
 
     .experience-panel h3 {
@@ -645,12 +708,11 @@ const whatsappLink =
       font-weight: 900;
     }
 
-    /* MISSION / VISION */
+    /* MISSION */
 
     .mission-grid {
       display: grid;
-      grid-template-columns:
-        repeat(2, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 24px;
       margin-top: 45px;
     }
@@ -679,8 +741,7 @@ const whatsappLink =
 
     .contact-reason-grid {
       display: grid;
-      grid-template-columns:
-        1fr .8fr;
+      grid-template-columns: 1fr .8fr;
       gap: 65px;
       align-items: center;
     }
@@ -718,8 +779,7 @@ const whatsappLink =
 
     .contact-grid {
       display: grid;
-      grid-template-columns:
-        .8fr 1.2fr;
+      grid-template-columns: .8fr 1.2fr;
       gap: 75px;
       align-items: start;
     }
@@ -791,8 +851,7 @@ const whatsappLink =
 
     .footer-grid {
       display: grid;
-      grid-template-columns:
-        1fr auto auto;
+      grid-template-columns: 1fr auto auto;
       gap: 30px;
       align-items: center;
     }
@@ -806,7 +865,7 @@ const whatsappLink =
       text-align: right;
     }
 
-    /* RESPONSIVE */
+    /* MOBILE */
 
     @media (max-width: 980px) {
       nav ul {
@@ -832,9 +891,9 @@ const whatsappLink =
       }
 
       .value-grid,
-      .solution-grid {
-        grid-template-columns:
-          repeat(2, 1fr);
+      .solution-grid,
+      .decision-grid {
+        grid-template-columns: repeat(2, 1fr);
       }
 
       .sector-card {
@@ -871,14 +930,15 @@ const whatsappLink =
       .sector-grid,
       .solution-grid,
       .difference-grid,
-      .mission-grid {
+      .mission-grid,
+      .decision-grid,
+      .comparison-grid {
         grid-template-columns: 1fr;
       }
 
       .value-item {
         border-right: 0;
-        border-bottom:
-          1px solid rgba(0,0,0,.15);
+        border-bottom: 1px solid rgba(0,0,0,.15);
       }
 
       .sector-card {
@@ -887,6 +947,8 @@ const whatsappLink =
 
       .solution-card,
       .difference-card,
+      .decision-card,
+      .comparison-box,
       .experience-panel,
       .mission-card,
       .contact-box,
@@ -916,35 +978,12 @@ const whatsappLink =
 
     <nav aria-label="Main navigation">
       <ul>
+        <li><a href="#solutions">Solutions</a></li>
+        <li><a href="#sectors">Industries</a></li>
+        <li><a href="#process">How We Work</a></li>
+        <li><a href="#why">Why Us</a></li>
         <li>
-          <a href="#solutions">
-            Solutions
-          </a>
-        </li>
-
-        <li>
-          <a href="#sectors">
-            Industries
-          </a>
-        </li>
-
-        <li>
-          <a href="#why">
-            Why Us
-          </a>
-        </li>
-
-        <li>
-          <a href="#experience">
-            Experience
-          </a>
-        </li>
-
-        <li>
-          <a
-            href="#contact"
-            class="nav-cta"
-          >
+          <a href="#contact" class="nav-cta">
             Request a Quote
           </a>
         </li>
@@ -957,8 +996,9 @@ const whatsappLink =
 
 <main id="top">
 
-  <section class="hero">
+  <!-- HERO -->
 
+  <section class="hero">
     <div class="container hero-grid">
 
       <div>
@@ -968,17 +1008,15 @@ const whatsappLink =
         </div>
 
         <h1>
-          Stay
-          <span>two steps</span>
-          ahead.
+          From project requirements
+          to <span>decision-ready solutions.</span>
         </h1>
 
         <p class="hero-copy">
-          We help contractors, project teams and businesses
-          locate, source and coordinate materials, products
-          and specialized supply requirements that can be
-          difficult, slow or costly to obtain through
-          conventional procurement channels.
+          We help contractors, project teams and businesses identify,
+          source, compare, validate and coordinate the products and
+          materials their projects need — reducing procurement time,
+          friction and risk.
         </p>
 
         <div class="hero-actions">
@@ -1000,7 +1038,8 @@ const whatsappLink =
         </div>
 
         <div class="hero-note">
-          Tell us what the project needs. We work on the sourcing path.
+          Hard-to-source. Long-lead. Specialized.
+          Or simply time-consuming.
         </div>
 
       </div>
@@ -1009,70 +1048,69 @@ const whatsappLink =
       <div class="hero-panel">
 
         <h3>
-          Time is money.
-          Procurement should protect both.
+          Stay two steps ahead
+          of procurement problems.
         </h3>
 
         <div class="hero-rule"></div>
 
         <p>
           Our value begins before the purchase order:
-          understanding the requirement, identifying supply
-          options, anticipating potential bottlenecks and
-          helping connect the project with practical sources.
+          understanding the requirement, identifying critical items,
+          evaluating supply options, preparing technical comparisons
+          and helping move the project toward an informed decision.
         </p>
 
       </div>
 
     </div>
-
   </section>
 
 
-  <section class="value-strip">
+  <!-- VALUE STRIP -->
 
+  <section class="value-strip">
     <div class="container value-grid">
 
       <div class="value-item">
-        <strong>Strategic Sourcing</strong>
-        <span>Built around the requirement.</span>
+        <strong>Project Intelligence</strong>
+        <span>Understand what the project requires.</span>
       </div>
 
       <div class="value-item">
-        <strong>Supplier Identification</strong>
+        <strong>Strategic Sourcing</strong>
         <span>Search beyond conventional channels.</span>
       </div>
 
       <div class="value-item">
-        <strong>Project Integration</strong>
-        <span>Supply aligned with execution needs.</span>
+        <strong>Technical Validation</strong>
+        <span>Compare before committing.</span>
       </div>
 
       <div class="value-item">
-        <strong>Commercial Focus</strong>
-        <span>Reduce friction, delay and wasted time.</span>
+        <strong>Project Supply</strong>
+        <span>Coordinate through delivery.</span>
       </div>
 
     </div>
-
   </section>
 
+
+  <!-- WHO WE ARE -->
 
   <section class="section">
 
     <div class="container intro-grid">
 
       <div>
-
         <div class="section-label">
           Who We Are
         </div>
 
         <h2>
-          We connect project demand
-          with practical supply solutions.
+          We reduce the work required
+          to make the right procurement decision.
         </h2>
-
       </div>
 
 
@@ -1085,16 +1123,17 @@ const whatsappLink =
 
         <p>
           Our role is to understand what a project needs,
-          identify possible sources, evaluate alternatives
-          and support the procurement path toward a practical
-          commercial solution.
+          identify supply paths, evaluate alternatives,
+          organize the relevant technical information
+          and help turn requirements into practical
+          procurement decisions.
         </p>
 
         <p style="margin-top:16px;">
-          We focus particularly on products, materials and
-          requirements where availability, specifications,
-          timing or supplier fragmentation create unnecessary
-          difficulty for the buyer.
+          We focus particularly where availability,
+          specifications, lead times, fragmented suppliers
+          or difficult sourcing create unnecessary
+          cost and management time.
         </p>
 
       </div>
@@ -1103,6 +1142,8 @@ const whatsappLink =
 
   </section>
 
+
+  <!-- SECTORS -->
 
   <section
     id="sectors"
@@ -1117,71 +1158,52 @@ const whatsappLink =
 
       <h2>
         Different industries.
-        One procurement objective:
+        One objective:
         keep the project moving.
       </h2>
 
       <p class="lead">
-        Our sector focus provides context for the requirement,
-        while our commercial model remains centered on sourcing,
-        supply coordination and project integration.
+        Our model is designed to support procurement requirements
+        across construction, electrical, industrial and
+        infrastructure environments.
       </p>
 
 
       <div class="sector-grid">
 
-        <article
-          class="sector-card"
-          aria-label="Construction procurement"
-        >
+        <article class="sector-card">
           <img
             src="/sector-construccion.jpg"
-            alt="Construction strategic procurement and project supply"
+            alt="Construction procurement and project supply"
             loading="lazy"
           />
-
           <div class="sector-overlay"></div>
         </article>
 
-
-        <article
-          class="sector-card"
-          aria-label="Electrical procurement"
-        >
+        <article class="sector-card">
           <img
             src="/sector-electricidad.jpg"
-            alt="Electrical strategic procurement and project supply"
+            alt="Electrical procurement and project supply"
             loading="lazy"
           />
-
           <div class="sector-overlay"></div>
         </article>
 
-
-        <article
-          class="sector-card"
-          aria-label="Industrial procurement"
-        >
+        <article class="sector-card">
           <img
             src="/sector-industrial.jpg"
-            alt="Industrial strategic procurement and project supply"
+            alt="Industrial procurement and project supply"
             loading="lazy"
           />
-
           <div class="sector-overlay"></div>
         </article>
 
-
-        <article
-          class="sector-card"
-          aria-label="Infrastructure procurement"
-        >
+        <article class="sector-card">
           <img
             src="/sector-infraestructura.jpg"
-            alt="Infrastructure strategic procurement and project supply"
+            alt="Infrastructure procurement and project supply"
             loading="lazy"
           />
-
           <div class="sector-overlay"></div>
         </article>
 
@@ -1191,6 +1213,123 @@ const whatsappLink =
 
   </section>
 
+
+  <!-- DECISION READY -->
+
+  <section class="section decision">
+
+    <div class="container">
+
+      <div class="section-label">
+        Decision-Ready Procurement
+      </div>
+
+      <h2>
+        We do more than find a product.
+        We help prepare the decision.
+      </h2>
+
+      <p class="lead">
+        When multiple products, manufacturers or alternatives exist,
+        we organize the information the project team needs
+        to evaluate the options faster.
+      </p>
+
+
+      <div class="decision-grid">
+
+        <article class="decision-card">
+          <span>REQUIREMENT</span>
+
+          <h3>
+            What was specified?
+          </h3>
+
+          <p>
+            Identify the requested product, technical requirement,
+            quantity, application and project conditions.
+          </p>
+        </article>
+
+
+        <article class="decision-card">
+          <span>ALTERNATIVE</span>
+
+          <h3>
+            What can supply it?
+          </h3>
+
+          <p>
+            Locate the original manufacturer or suitable
+            alternative products and available supply paths.
+          </p>
+        </article>
+
+
+        <article class="decision-card">
+          <span>COMPARISON</span>
+
+          <h3>
+            Does it comply?
+          </h3>
+
+          <p>
+            Compare technical characteristics,
+            specifications and material differences.
+          </p>
+        </article>
+
+
+        <article class="decision-card">
+          <span>COMMERCIAL</span>
+
+          <h3>
+            What does it cost?
+          </h3>
+
+          <p>
+            Evaluate price, availability, lead time
+            and commercial conditions.
+          </p>
+        </article>
+
+
+        <article class="decision-card">
+          <span>APPROVAL</span>
+
+          <h3>
+            What needs approval?
+          </h3>
+
+          <p>
+            Organize technical documentation and
+            identify relevant deviations for review.
+          </p>
+        </article>
+
+
+        <article class="decision-card">
+          <span>DECISION</span>
+
+          <h3>
+            Make the choice easier.
+          </h3>
+
+          <p>
+            Give the buyer or project team
+            a clearer basis for approval,
+            rejection or purchase.
+          </p>
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- SOLUTIONS -->
 
   <section
     id="solutions"
@@ -1209,88 +1348,71 @@ const whatsappLink =
       </h2>
 
       <p class="lead">
-        Send us the specifications, quantities,
-        timing and delivery requirements.
-        We evaluate the sourcing challenge and
-        determine where we may create value.
+        Send us specifications, plans, quantities,
+        timing or the sourcing problem itself.
+        We evaluate where we can create value.
       </p>
 
 
       <div class="solution-grid">
 
         <article class="solution-card">
+          <div class="solution-num">01</div>
 
-          <div class="solution-num">
-            01
-          </div>
+          <h3>
+            BOM / BOQ Analysis
+          </h3>
+
+          <p>
+            Organize project requirements and help identify
+            the products, materials and equipment that
+            require procurement attention.
+          </p>
+        </article>
+
+
+        <article class="solution-card">
+          <div class="solution-num">02</div>
 
           <h3>
             Strategic Sourcing
           </h3>
 
           <p>
-            Search for products, materials and suppliers
-            according to project specifications,
-            commercial priorities and timing.
+            Search for manufacturers, distributors
+            and supply alternatives according to
+            technical and commercial requirements.
           </p>
-
         </article>
 
 
         <article class="solution-card">
-
-          <div class="solution-num">
-            02
-          </div>
+          <div class="solution-num">03</div>
 
           <h3>
-            Supplier Identification
+            Technical Comparison
           </h3>
 
           <p>
-            Expand the sourcing field when conventional
-            channels do not provide the required product,
-            lead time or commercial solution.
+            Compare requested products against
+            proposed alternatives and organize
+            the relevant technical differences.
           </p>
-
         </article>
 
 
         <article class="solution-card">
-
-          <div class="solution-num">
-            03
-          </div>
+          <div class="solution-num">04</div>
 
           <h3>
             Project Supply
           </h3>
 
           <p>
-            Help coordinate products and materials
-            around the practical needs of the project,
-            rather than isolated purchasing activity.
+            Coordinate procurement and supply
+            around project requirements,
+            commercial conditions and delivery needs.
           </p>
-
-        </article>
-
-
-        <article class="solution-card">
-
-          <div class="solution-num">
-            04
-          </div>
-
-          <h3>
-            Alternative Solutions
-          </h3>
-
-          <p>
-            When the original sourcing path creates
-            delays or constraints, identify alternatives
-            that may satisfy the underlying requirement.
-          </p>
-
         </article>
 
       </div>
@@ -1299,6 +1421,230 @@ const whatsappLink =
 
   </section>
 
+
+  <!-- TECHNICAL COMPARISON -->
+
+  <section class="section comparison">
+
+    <div class="container">
+
+      <div class="section-label">
+        Alternative Product Support
+      </div>
+
+      <h2>
+        Different manufacturer?
+        Make the differences visible.
+      </h2>
+
+      <p class="lead">
+        When an alternate product is proposed,
+        the project should not have to compare
+        two technical documents from scratch.
+      </p>
+
+
+      <div class="comparison-grid">
+
+        <div class="comparison-box">
+
+          <h3>
+            Technical comparison
+          </h3>
+
+          <ul>
+            <li>Requested specification</li>
+            <li>Proposed product specification</li>
+            <li>Manufacturer and model</li>
+            <li>Performance characteristics</li>
+            <li>Materials and dimensions</li>
+            <li>Electrical / mechanical requirements</li>
+            <li>Identified deviations</li>
+          </ul>
+
+        </div>
+
+
+        <div class="comparison-box">
+
+          <h3>
+            Commercial comparison
+          </h3>
+
+          <ul>
+            <li>Price</li>
+            <li>Availability</li>
+            <li>Lead time</li>
+            <li>Warranty</li>
+            <li>Delivery conditions</li>
+            <li>Documentation available</li>
+            <li>Approval requirements</li>
+          </ul>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- PROCESS -->
+
+  <section
+    id="process"
+    class="section"
+  >
+
+    <div class="container process-grid">
+
+      <div>
+
+        <div class="section-label">
+          How We Work
+        </div>
+
+        <h2>
+          Discover.
+          Analyze.
+          Source.
+          Validate.
+          Deliver.
+          Document.
+        </h2>
+
+        <p class="lead">
+          A disciplined procurement process reduces
+          unnecessary sourcing friction and creates
+          better information for decision-making.
+        </p>
+
+      </div>
+
+
+      <div class="process-steps">
+
+        <div class="process-step">
+
+          <strong>01</strong>
+
+          <div>
+            <h3>
+              Discover
+            </h3>
+
+            <p>
+              Understand the project, requirement,
+              specification, quantity, timing and destination.
+            </p>
+          </div>
+
+        </div>
+
+
+        <div class="process-step">
+
+          <strong>02</strong>
+
+          <div>
+            <h3>
+              Analyze
+            </h3>
+
+            <p>
+              Organize the BOM/BOQ and identify
+              sensitive, specialized, long-lead
+              or difficult-to-source items.
+            </p>
+          </div>
+
+        </div>
+
+
+        <div class="process-step">
+
+          <strong>03</strong>
+
+          <div>
+            <h3>
+              Source
+            </h3>
+
+            <p>
+              Identify manufacturers,
+              distributors, suppliers
+              and alternative supply paths.
+            </p>
+          </div>
+
+        </div>
+
+
+        <div class="process-step">
+
+          <strong>04</strong>
+
+          <div>
+            <h3>
+              Validate
+            </h3>
+
+            <p>
+              Compare technical requirements,
+              identify deviations and prepare
+              relevant documentation for review.
+            </p>
+          </div>
+
+        </div>
+
+
+        <div class="process-step">
+
+          <strong>05</strong>
+
+          <div>
+            <h3>
+              Deliver
+            </h3>
+
+            <p>
+              Coordinate commercial conditions,
+              purchasing and logistics around
+              the project requirement.
+            </p>
+          </div>
+
+        </div>
+
+
+        <div class="process-step">
+
+          <strong>06</strong>
+
+          <div>
+            <h3>
+              Document
+            </h3>
+
+            <p>
+              Maintain relevant technical,
+              commercial and procurement documentation
+              for traceability and project records.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- WHY US -->
 
   <section
     id="why"
@@ -1317,9 +1663,9 @@ const whatsappLink =
       </h2>
 
       <p class="lead">
-        The cost of a product is only part of the equation.
-        Delays, fragmented sourcing, unavailable material
-        and lost management time also have economic value.
+        The purchase price is only one part of the cost.
+        Delays, unavailable products, fragmented sourcing
+        and management time also have economic value.
       </p>
 
 
@@ -1334,9 +1680,8 @@ const whatsappLink =
           </h3>
 
           <p>
-            We look ahead for possible sourcing issues,
-            supply constraints and alternative paths
-            before they become larger project problems.
+            Identify requirements and potential sourcing
+            constraints before they become larger problems.
           </p>
 
         </article>
@@ -1347,13 +1692,13 @@ const whatsappLink =
           <span>02</span>
 
           <h3>
-            Commercial Experience
+            One Point of Coordination
           </h3>
 
           <p>
-            Our background combines sales,
-            project budgeting, supplier relationships,
-            customer solutions and commercial execution.
+            Reduce fragmented communication
+            between multiple products,
+            suppliers and sourcing paths.
           </p>
 
         </article>
@@ -1364,15 +1709,13 @@ const whatsappLink =
           <span>03</span>
 
           <h3>
-            Technical Understanding
+            Technical + Commercial Thinking
           </h3>
 
           <p>
-            Experience reading plans,
-            interpreting project requirements
-            and developing budgets helps bridge
-            the communication between buyer,
-            project and supplier.
+            Bring specifications, price,
+            availability and project context
+            into the same procurement decision.
           </p>
 
         </article>
@@ -1388,8 +1731,8 @@ const whatsappLink =
 
           <p>
             We are not limited to asking
-            “who sells this?”
-            We focus on the broader question:
+            “Who sells this?”
+            We focus on:
             “How can this requirement be solved?”
           </p>
 
@@ -1402,132 +1745,7 @@ const whatsappLink =
   </section>
 
 
-  <section class="section">
-
-    <div class="container process-grid">
-
-      <div>
-
-        <div class="section-label">
-          How We Work
-        </div>
-
-        <h2>
-          From requirement
-          to sourcing path.
-        </h2>
-
-        <p class="lead">
-          A disciplined process reduces unnecessary
-          procurement friction and creates clearer
-          commercial decisions.
-        </p>
-
-      </div>
-
-
-      <div class="process-steps">
-
-        <div class="process-step">
-
-          <strong>01</strong>
-
-          <div>
-            <h3>
-              Understand the requirement
-            </h3>
-
-            <p>
-              Product, specification, quantity,
-              project context, timing and destination.
-            </p>
-          </div>
-
-        </div>
-
-
-        <div class="process-step">
-
-          <strong>02</strong>
-
-          <div>
-            <h3>
-              Map the sourcing challenge
-            </h3>
-
-            <p>
-              Determine availability,
-              supplier limitations,
-              possible alternatives and
-              commercial constraints.
-            </p>
-          </div>
-
-        </div>
-
-
-        <div class="process-step">
-
-          <strong>03</strong>
-
-          <div>
-            <h3>
-              Identify supply options
-            </h3>
-
-            <p>
-              Search and compare potential
-              sources according to the
-              actual project requirement.
-            </p>
-          </div>
-
-        </div>
-
-
-        <div class="process-step">
-
-          <strong>04</strong>
-
-          <div>
-            <h3>
-              Coordinate the solution
-            </h3>
-
-            <p>
-              Align the commercial path,
-              procurement conditions
-              and supply objective.
-            </p>
-          </div>
-
-        </div>
-
-
-        <div class="process-step">
-
-          <strong>05</strong>
-
-          <div>
-            <h3>
-              Keep the project moving
-            </h3>
-
-            <p>
-              Reduce avoidable delays,
-              fragmented communication
-              and unnecessary sourcing friction.
-            </p>
-          </div>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </section>
-
+  <!-- EXPERIENCE -->
 
   <section
     id="experience"
@@ -1555,9 +1773,8 @@ const whatsappLink =
         </p>
 
         <p class="lead">
-          That combination matters because sourcing
-          decisions rarely exist in isolation.
-          They affect budgets, schedules,
+          Those capabilities matter because procurement
+          decisions affect budgets, schedules,
           specifications and client expectations.
         </p>
 
@@ -1572,42 +1789,23 @@ const whatsappLink =
 
         <ul class="experience-list">
 
-          <li>
-            Project design and budget preparation
-          </li>
+          <li>Project design and budget preparation</li>
 
-          <li>
-            Technical and consultative sales
-          </li>
+          <li>Technical and consultative sales</li>
 
-          <li>
-            Supplier relationship management
-          </li>
+          <li>Supplier relationship management</li>
 
-          <li>
-            Blueprint reading and measurement
-          </li>
+          <li>Blueprint reading and measurement</li>
 
-          <li>
-            Construction-related material experience
-          </li>
+          <li>Construction-related material experience</li>
 
-          <li>
-            Customer needs analysis
-          </li>
+          <li>Customer needs analysis</li>
 
-          <li>
-            Commercial strategy and negotiation
-          </li>
+          <li>Commercial strategy and negotiation</li>
 
-          <li>
-            Project and operational coordination
-          </li>
+          <li>Project and operational coordination</li>
 
-          <li>
-            Solution development for
-            active and prospective customers
-          </li>
+          <li>Solution development for customer requirements</li>
 
         </ul>
 
@@ -1617,6 +1815,8 @@ const whatsappLink =
 
   </section>
 
+
+  <!-- MISSION / VISION -->
 
   <section class="section">
 
@@ -1641,12 +1841,10 @@ const whatsappLink =
           </h3>
 
           <p>
-            To help contractors,
-            companies and project teams obtain
-            the products, materials and supply
-            solutions they need through disciplined
-            sourcing, responsive coordination
-            and commercially sound execution.
+            To help contractors, companies and project teams
+            make better procurement decisions by combining
+            disciplined sourcing, technical comparison,
+            responsive coordination and reliable project supply.
           </p>
 
         </article>
@@ -1660,11 +1858,11 @@ const whatsappLink =
 
           <p>
             To become a trusted strategic procurement
-            and project supply partner recognized
-            for anticipation, reliability,
-            commercial intelligence and the ability
-            to transform difficult sourcing requirements
-            into practical solutions.
+            and project supply partner recognized for
+            anticipation, commercial intelligence,
+            technical clarity and the ability to transform
+            complex sourcing requirements into practical,
+            decision-ready solutions.
           </p>
 
         </article>
@@ -1675,6 +1873,8 @@ const whatsappLink =
 
   </section>
 
+
+  <!-- CONTACT TRIGGER -->
 
   <section class="section contact-reason">
 
@@ -1690,14 +1890,15 @@ const whatsappLink =
         </div>
 
         <h2>
-          When sourcing is consuming
+          When procurement is consuming
           more time than it should.
         </h2>
 
         <p>
-          Contact us when the product is difficult to locate,
-          lead times are creating problems,
+          Contact us when a product is difficult to locate,
+          lead times are creating risk,
           specifications require additional research,
+          an alternate needs technical comparison,
           multiple suppliers are creating unnecessary friction,
           or your team simply needs another sourcing path.
         </p>
@@ -1713,11 +1914,11 @@ const whatsappLink =
         </strong>
 
         <p>
-          Send us the requirement.
-          Specifications, plans,
-          quantities, photos, manufacturer references
-          or even a description of the problem
-          can be the starting point.
+          Send us the requirement:
+          specifications, plans, quantities,
+          photographs, manufacturer references,
+          BOM/BOQ or simply a description
+          of the problem.
         </p>
 
       </div>
@@ -1726,6 +1927,8 @@ const whatsappLink =
 
   </section>
 
+
+  <!-- CONTACT -->
 
   <section
     id="contact"
@@ -1745,29 +1948,24 @@ const whatsappLink =
         </h2>
 
         <p>
-          If you already know exactly what you need,
+          If you know exactly what you need,
           send the specifications.
           If the sourcing path is unclear,
           tell us the problem.
         </p>
 
+
         <div class="contact-links">
 
-          <a
-            href={`mailto:${quotesEmail}`}
-          >
+          <a href={`mailto:${quotesEmail}`}>
             {quotesEmail}
           </a>
 
-          <a
-            href={`mailto:${contactEmail}`}
-          >
+          <a href={`mailto:${contactEmail}`}>
             {contactEmail}
           </a>
 
-          <a
-            href={`tel:${phoneLink}`}
-          >
+          <a href={`tel:${phoneLink}`}>
             {phoneDisplay}
           </a>
 
@@ -1789,30 +1987,15 @@ const whatsappLink =
         </p>
 
         <ul>
-          <li>
-            Product or material description
-          </li>
-
-          <li>
-            Specifications or manufacturer reference
-          </li>
-
-          <li>
-            Required quantity
-          </li>
-
-          <li>
-            Delivery location
-          </li>
-
-          <li>
-            Required timing
-          </li>
-
-          <li>
-            Plans, photographs or technical documentation
-          </li>
+          <li>Product or material description</li>
+          <li>Plans, BOM or BOQ</li>
+          <li>Specifications or manufacturer reference</li>
+          <li>Required quantity</li>
+          <li>Delivery location</li>
+          <li>Required timing</li>
+          <li>Technical documentation or photographs</li>
         </ul>
+
 
         <div class="contact-actions">
 
@@ -1848,24 +2031,20 @@ const whatsappLink =
   <div class="container footer-grid">
 
     <div>
-
       <img
         src="/LOGO-2PASOSADELANTE.png"
         alt="2 Pasos Adelante"
         class="footer-logo"
       />
-
     </div>
-
 
     <div>
       Strategic Procurement • Sourcing • Project Supply
     </div>
 
-
     <div class="footer-contact">
-      © {new Date().getFullYear()}
-      2 Pasos Adelante
+      © {new Date().getFullYear()} 2 Pasos Adelante.
+      All rights reserved.
     </div>
 
   </div>
